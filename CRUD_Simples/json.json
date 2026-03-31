@@ -1,0 +1,20 @@
+{
+    "professores":[
+{
+    "nome": "João",
+    "idade":20
+},
+{
+    "nome": "Maria",
+    "idade": 19
+}
+],
+    "alunos":[{
+        "nome": "Rian",
+        "idade": 16
+    },
+    {
+        "nome": "Pedro",
+        "idade": 19
+    }
+]}
